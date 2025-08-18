@@ -27,7 +27,7 @@ This structure ensures the admin can perform multiple tasks in one session witho
 
 
 
-Console.WriteLine("Press 1 if you are Admin \nPress 2 If you are admin: ");
+Console.WriteLine("Press 1 if you are Admin \nPress 2 If you are user: ");
 int enterUserChoice = Convert.ToInt32(Console.ReadLine());
 
 switch (enterUserChoice)
