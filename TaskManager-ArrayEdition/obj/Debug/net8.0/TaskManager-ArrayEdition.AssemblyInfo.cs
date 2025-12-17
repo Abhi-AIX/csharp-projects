@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskManager-ArrayEdition")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb1b4bd026d0c4a22e8164e9812e8d04ac5ab048")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskManager-ArrayEdition")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskManager-ArrayEdition")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,4 +8,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Assets\InfoGraphics\" />
+    <Folder Include="Assets\Docs\" />
+  </ItemGroup>
+
 </Project>
