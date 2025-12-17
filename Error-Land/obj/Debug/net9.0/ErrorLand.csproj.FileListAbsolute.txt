@@ -1,0 +1,14 @@
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/bin/Debug/net9.0/ErrorLand
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/bin/Debug/net9.0/ErrorLand.deps.json
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/bin/Debug/net9.0/ErrorLand.runtimeconfig.json
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/bin/Debug/net9.0/ErrorLand.dll
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/bin/Debug/net9.0/ErrorLand.pdb
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.AssemblyInfoInputs.cache
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.AssemblyInfo.cs
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.csproj.CoreCompileInputs.cache
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.dll
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/refint/ErrorLand.dll
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.pdb
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ErrorLand.genruntimeconfig.cache
+/Users/abhinavbellamkonda/Desktop/dotnetworkspace/ErrorLand/obj/Debug/net9.0/ref/ErrorLand.dll
