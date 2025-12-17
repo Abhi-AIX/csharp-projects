@@ -1,36 +1,10 @@
-# Build directories
+# Ignore build artifacts
 bin/
 obj/
 
-# Visual Studio files
+# IDE and OS files
 .vs/
 *.user
 *.suo
-*.userosscache
-*.sln.docstates
-
-# Rider IDE files
-.idea/
-*.sln.iml
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# NuGet packages
-*.nupkg
-packages/
-
-# Logs
+*.DS_Store
 *.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Publish output
-*.publish/
-
-# Dotnet watch files
-.dotnetwatch/
-
